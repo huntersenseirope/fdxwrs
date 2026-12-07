@@ -1,0 +1,11 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+main_activity_inject = "java/MainActivity.java"
+java_files = [
+    "java/ForegroundService.java",
+    "java/videodecode/VideoDecoder.java",
+    "java/textinput/InputConnection.java",
+    "java/textinput/State.java",
+    "java/textinput/Listener.java",
+    "java/textinput/Settings.java",
+    "java/textinput/GameTextInput.java"
+]

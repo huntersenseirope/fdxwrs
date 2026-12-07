@@ -1,0 +1,16 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+#/usr/bin/env bash
+: '
+Copies all ZK binary files (.zk.bin) from the main repository into a destination folder
+in the fuzzing directory. This allows the compiled example binaries to be used as
+test inputs for the fuzzer. This should in turn allow for more efficient fuzzing.
+'
+set -e
+
+# Run from inside fuzz/honggfuzz directory
+CWD=$(pwd)
+DST=$CWD/hfuzz_workspace/zkbinary-decode/input/
+cd ..
+mkdir -p $DST
+find -name "*.zk.bin" -exec cp {} $DST \;
+cd $CWD

@@ -1,0 +1,10 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+\DFT:{\textrm{DFT}}
+\hash:{\textrm{hash}}
+\t:{\textrm{#1}}
+\~:{\sim}
+\cN:{\mathcal{N}}
+\cX:{\mathcal{X}}
+\cY:{\mathcal{Y}}
+\ran:{\textrm{ran}}
+\max:{\textrm{max}}
